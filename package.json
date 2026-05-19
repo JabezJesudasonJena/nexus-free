@@ -21,6 +21,9 @@
     "url": "https://github.com/JabezJesudasonJena/nexus-free/issues"
   },
   "homepage": "https://github.com/JabezJesudasonJena/nexus-free#readme",
+  "engines": {
+    "node": "18.x"
+  },
   "dependencies": {
     "express": "^5.2.1"
   }

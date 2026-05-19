@@ -1,0 +1,27 @@
+{
+  "name": "nexus-free",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build" : "echo \"Building the project...\" && exit 0",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JabezJesudasonJena/nexus-free.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JabezJesudasonJena/nexus-free/issues"
+  },
+  "homepage": "https://github.com/JabezJesudasonJena/nexus-free#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
